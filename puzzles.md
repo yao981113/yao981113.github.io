@@ -8,7 +8,6 @@ I have been hunting with [✈️✈️✈️Galactic Trendsetters✈️✈️✈
 The list of past hunts can be found [here](https://galacticpuzzlehunt.com/archive).
 
 * 2026
-  (Public access not available yet; the links currently only work if you are participating and have unlocked the puzzle.)
   * [Stacked](https://2026.galacticpuzzlehunt.com/puzzle/stacked)
   * [Fuzzy Logic](https://2026.galacticpuzzlehunt.com/puzzle/fuzzy-logic)
   * [Duality II](https://2026.galacticpuzzlehunt.com/puzzle/duality-ii)
