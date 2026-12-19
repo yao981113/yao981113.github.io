@@ -55,7 +55,7 @@ This is an annual in-person puzzle hunt held at MIT every year, generally consid
 
 ## Cipher & Code Breaking Competition (CCBC)
 
-This is an annual online puzzle hunt in China, following a similar format as MIT Mystery Hunt where the winning team each year writes the next hunt. I was on the team who won CCBC 11 and hence helped write [CCBC 12](https://ccbc12.cipherpuzzles.com/) in 2022.
+This is an annual online puzzle hunt in China, following a similar format as MIT Mystery Hunt where the winning team each year writes the next hunt. I was on the team who won CCBC 11 and hence helped write [CCBC 12](https://ccbc12.cipherpuzzles.com/) in 2022. Being one of the more experienced members of the writing team, I ended up designing most of the hunt's structure and all of the meta-puzzles.
 
 This hunt is themed around time loops and time travel, so each puzzle is labeled by a year and each round is called a "timeline". Needless to say, some puzzles require knowing Chinese to solve, although there are also many that are more language-neutral.
 
@@ -70,7 +70,7 @@ This hunt is themed around time loops and time travel, so each puzzle is labeled
 
 ## PEA Puzzle Hunt
 
-This is a puzzle hunt that I helped start in high school after participating in the MIT Mystery Hunt for the first time in 2016. I wrote puzzles for 2016-2017 as a student and 2018/2020 as an alum. The hunt archive is [here](https://www.peapuzzlehunt.com/previous-hunt), although old hunts are not very well-preserved and not very well-documented.
+This is a puzzle hunt that I helped start in high school after participating in the MIT Mystery Hunt for the first time in 2016. I wrote puzzles for 2016/2017 as a student and 2018/2020 as an alum. These were some of the first hunt puzzles I have ever written, so they tend to be rough around the edges. The hunt archive is [here](https://www.peapuzzlehunt.com/previous-hunt), although old hunts are not very well-preserved and not very well-documented.
 
 (TODO add list)
 
