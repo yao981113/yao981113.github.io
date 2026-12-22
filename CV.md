@@ -21,6 +21,8 @@ Algebraic and geometric combinatorics, especially combinatorics related to matro
 
 (In reverse chronological order)
 
+* **A Short Certified Proof of Kalai's 3^d Conjecture in Dimension Five**, Jesús A. De Loera, Ethan Fang, Shengtao Guo, Junwei Lu, Santiago Morales, Yuan Yao, Hailun Zheng (+AI)
+  * [arXiv:2612.32282](https://www.arxiv.org/abs/2612.32282)
 * **Traveling Salesman Problem on Graphs with Proportional Independent Set**, Ethan X. Fang, Shengtao Guo, Junwei Lu, Yuan Yao (+AI)
   * [arXiv:2610.41178](https://www.arxiv.org/abs/2610.41178)
 * **Unimodality of Independence Polynomials for Sufficiently Large Forests**, Ethan X. Fang, Junwei Lu, Eran Nevo, Yuan Yao, Hailun Zheng (+AI)
